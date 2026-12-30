@@ -37,3 +37,4 @@
 ### T
 - Takane Lui.png - UMA_0126/Twitter ユウマ/pixiv
 - Takane Lui Dark.jpg - curry_and_rice4/Twitter 石原竜也/pixiv
+- Tokino Sora.jpg - amadeus0903/Twitter 명몽호치/pixiv
