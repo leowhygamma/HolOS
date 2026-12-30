@@ -5,4 +5,4 @@ This is a small, unofficial, and unendorsed repository to collect various arts r
 - Icons - A folder with icons.
 - Wallpapers - A folder containing wallpapers.
 > [!NOTE]
-> All credits are listed in each folder under Credits.md as necessary
+> All credits are listed in the Credits folder.
