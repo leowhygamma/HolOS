@@ -8,10 +8,10 @@
 
 ### H
 - Hakui Koyori.jpg - kaiju_ryoku08/Twitter 怪重力/pixiv
-- Hoshimachi Suisei.jpg - tabakko/Twitter Hyde/Pixiv
+- Hoshimachi Suisei.jpg - tabakko/Twitter Hyde/pixiv
 
 ### K
-- Kazama Iroha.jpg - koluc4/Twitter KOLU/Pixiv
+- Kazama Iroha.jpg - koluc4/Twitter KOLU/pixiv
 
 ### M
 - miComet.jpg - asa\_\_\_ttt/Twitter 朝倉拓3/pixiv
