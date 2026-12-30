@@ -9,6 +9,7 @@
 ### H
 - Hakui Koyori.jpg - kaiju_ryoku08/Twitter 怪重力/pixiv
 - Hoshimachi Suisei.jpg - tabakko/Twitter Hyde/pixiv
+- Hoshou Marine.jpeg - HimeganeTako/Twitter Tokkun/pixiv
 
 ### K
 - Kazama Iroha.jpg - koluc4/Twitter KOLU/pixiv
