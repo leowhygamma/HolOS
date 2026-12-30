@@ -1,9 +1,8 @@
 # Credits List
-<a name = "AList"></a>
-[A](#AList)
+[A](#AList) B 
 ### A
-AZKi.png - Ringosan_Works/Twitter and RINGOSAN/Pixiv
+AZKi.png - Ringosan_Works/Twitter, RINGOSAN/Pixiv
 ### C
-Capsule.png
+Capsule.png - T_blence/Twitter, Turbulence/Pixiv
 ### H
-Hakui Koyori.jpg - kaiju_ryoku08/Twitter and 怪重力/Pixiv
+Hakui Koyori.jpg - kaiju_ryoku08/Twitter, 怪重力/Pixiv
