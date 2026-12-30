@@ -4,3 +4,5 @@ This is a small, unofficial, and unendorsed repository to collect various arts r
 - LibreWolf Configuration - A custom LibreWolf configuration for NixOS.
 - Icons - A folder with icons.
 - Wallpapers - A folder containing wallpapers.
+> [!NOTE]
+> All credits are listed in each folder under Credits.md as necessary
